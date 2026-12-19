@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "prisma generate && next build",
+    "dev": "node initiate && next dev",
+    "build": "node initiate && prisma generate && next build",
     "db:migrate": "prisma migrate deploy",
     "db:studio": "prisma studio",
-    "start": "next start",
+    "start": "node initiate && next start",
     "lint": "eslint",
     "test": "vitest run",
     "test:watch": "vitest"
